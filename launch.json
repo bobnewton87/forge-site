@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "live": true,
+  "at": "2026-12-09T11:43:51Z",
+  "links": { "ios": "https://apps.apple.com/app/id6829827289", "android": "https://play.google.com/store/apps/details?id=com.forgetrainanywhere.app" },
+  "offers": {
+    "ios": {
+      "forge": { "code": "BETAFORGE", "until": "2027-03-07T23:59:00-06:00" },
+      "strength": { "code": "BETASTRENGTH", "until": "2027-03-07T23:59:00-06:00" },
+      "run": { "code": "BETARUN", "until": "2027-03-07T23:59:00-06:00" }
+    },
+    "android": {}
+  }
+}
